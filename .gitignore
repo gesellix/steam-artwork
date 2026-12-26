@@ -32,3 +32,10 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Build output and packages
+/bin/
+*-steam.tar.gz
+
+.DS_Store
+.idea/

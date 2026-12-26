@@ -1,0 +1,11 @@
+version: "2"
+
+linters:
+  exclusions:
+    rules:
+      # Where it matters, the error of Close is checked.
+      - linters: [errcheck]
+        text: "\\.Close"
+formatters:
+  enable:
+    - gofmt
